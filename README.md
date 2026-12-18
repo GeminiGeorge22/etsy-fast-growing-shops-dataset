@@ -44,7 +44,7 @@ The 50 shops that added the most sales in the last 28 days. Together they added 
 |---|---|
 | `shop` | Etsy shop name |
 | `shop_url` | Public Etsy shop URL |
-| `headline` | Shop headline as shown on Etsy (may be blank) |
+| `headline` | Shop headline as shown on Etsy (Unknown if blank) |
 | `total_sales` | Lifetime sales count at the last read |
 | `sales_last_28d` | Sales added in the last 28 days |
 | `growth_28d_pct` | Sales added in the last 28 days as a percent of lifetime sales before that window |
@@ -56,7 +56,7 @@ The 50 shops that added the most sales in the last 28 days. Together they added 
 | `location` | Shop location as shown on Etsy (blank if unknown) |
 | `country` | Country parsed from the location (blank if unknown) |
 
-Unknown values are shown as N/A in the sample file, never filled with 0.
+Unknown values are shown as "Unknown" in the sample file, never filled with 0.
 
 ## What this data cannot show
 
