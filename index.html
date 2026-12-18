@@ -21,7 +21,8 @@ h1{font-size:clamp(24px,4vw,36px);margin:8px 0 10px;line-height:1.15}.sub{color:
 .tbl{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px}
 table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
 th{background:#f3ece3}th.l,td.l{text-align:left}td.hl{white-space:normal;min-width:220px;color:var(--muted)}
-.note{color:var(--muted);font-size:14px}.fresh{background:#eef6ee;border:1px solid #cfe3cf;border-radius:10px;padding:10px 14px;margin:18px 0}
+.note{color:var(--muted);font-size:14px}.growth-note{background:#fff8e6;border:1px solid #ecd9a6;border-left:4px solid var(--accent);border-radius:8px;padding:10px 14px;margin:0 0 18px;font-size:15px}
+.fresh{background:#eef6ee;border:1px solid #cfe3cf;border-radius:10px;padding:10px 14px;margin:18px 0}
 .buy{background:#fff4ea;border:2px solid var(--accent);border-radius:14px;padding:20px;margin:26px 0}.buy h2{margin:0 0 6px}
 #nq{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;font-size:16px;margin:8px 0}
 ul.niches{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
@@ -39,9 +40,10 @@ footer{color:var(--muted);font-size:13px;padding:20px 0 40px}
 <section class="stats" aria-label="Snapshot highlights">
 <div class="stat"><b>58,208</b><span>fast-growing Etsy shops in the full snapshot</span></div>
 <div class="stat"><b>31.5M+</b><span>sales added by these shops in 28 days</span></div>
-<div class="stat"><b>3,323</b><span>shops doubled their lifetime sales or more in 28 days</span></div>
+<div class="stat"><b>3,323</b><span>shops doubled their all-time total sales in 28 days (mostly newer shops with fewer earlier sales)</span></div>
 <div class="stat"><b>50</b><span>niche pages</span></div>
 </section>
+<p class="note growth-note"><b>How growth is measured:</b> 28-day growth is the shop&#x27;s sales in the last 28 days divided by its all-time sales before those 28 days (28-day sales ÷ prior all-time sales). It is not month-over-month growth, so newer or smaller shops with fewer earlier sales score highest. A shop that &quot;doubled&quot; is a shop whose all-time total sales doubled in those 28 days.</p>
 <p class="fresh">Want this fresh every day? Use the Etsy Sales Tracker on Apify: <a href="https://apify.com/publicrecords/etsy-shop-velocity" rel="noopener">apify.com/publicrecords/etsy-shop-velocity</a></p>
 <h2>Find your niche</h2>
 <p class="note">The search box finds which niche page to open. It does not search individual shops.</p>
@@ -104,7 +106,7 @@ footer{color:var(--muted);font-size:13px;padding:20px 0 40px}
 <p>The full Dec 17, 2026 snapshot as a one-time CSV for $19. Or download the free 50-shop sample: <a href="sample_50_fast_growing_etsy_shops.csv" download>sample_50_fast_growing_etsy_shops.csv</a>.</p>
 <div class="cta" style="margin:6px 0 0"><a class="btn primary" href="https://buy.stripe.com/cNi4gz3lacSIblhcR1bsc01?client_reference_id=pages" rel="noopener">Get the full snapshot CSV — $19</a><a class="btn ghost" href="sample_50_fast_growing_etsy_shops.csv" download>Free 50-shop CSV</a></div>
 </section>
-<footer><p>By Etsy Pulse (Publicrecords Data). Not affiliated with Etsy, Inc. Snapshot date Dec 17, 2026; this is a snapshot, not a live feed. 28-day growth is sales added in the last 28 days as a percent of lifetime sales before that window. A dash (—) means the value was not shown on the shop page. Questions: <a href="mailto:etsypulse@agentmail.to">etsypulse@agentmail.to</a>.</p></footer>
+<footer><p>By Etsy Pulse (Publicrecords Data). Not affiliated with Etsy, Inc. Snapshot date Dec 17, 2026; this is a snapshot, not a live feed. 28-day growth is the shop's sales in the last 28 days divided by its all-time sales before those 28 days; it is not month-over-month growth. A dash (—) means the value was not shown on the shop page. Questions: <a href="mailto:etsypulse@agentmail.to">etsypulse@agentmail.to</a>.</p></footer>
 </main>
 <script>
 (function(){

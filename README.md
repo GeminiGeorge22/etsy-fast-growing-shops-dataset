@@ -32,7 +32,8 @@ The first 10 shops of the free 50-shop sample, sorted by sales added in the last
 
 - **58,208 Etsy shops**, each with at least 100 sales added in the last 28 days and read within the last 7 days.
 - Together these shops added **31.5 million+ sales in the last 28 days**.
-- **8,623 shops grew their lifetime sales by 40% or more** in the last 28 days, and **3,323 doubled or more**.
+- **8,623 shops grew their all-time total sales by 40% or more** in the last 28 days, and **3,323 shops doubled their all-time total sales in 28 days** (mostly newer shops with fewer earlier sales).
+- **How growth is measured:** growth here is the shop's sales in the last 28 days divided by its all-time sales before those 28 days (28-day sales ÷ prior all-time sales). It is not month-over-month growth, so newer or smaller shops with fewer earlier sales score highest. A shop that "doubled" is a shop whose all-time total sales doubled in those 28 days.
 - Top countries: United States 38,674 shops, United Kingdom 4,606, Canada 1,697, India 986, Ukraine 791.
 - Snapshot date: Dec 17, 2026. Built from a panel of about 400,000 Etsy shops.
 
@@ -47,7 +48,7 @@ The 50 shops that added the most sales in the last 28 days. Together they added 
 | `headline` | Shop headline as shown on Etsy (Unknown if blank) |
 | `total_sales` | Lifetime sales count at the last read |
 | `sales_last_28d` | Sales added in the last 28 days |
-| `growth_28d_pct` | Sales added in the last 28 days as a percent of lifetime sales before that window |
+| `growth_28d_pct` | The shop's sales in the last 28 days divided by its all-time sales before those 28 days (28-day sales ÷ prior all-time sales), as a percent. Not month-over-month growth, so newer or smaller shops with fewer earlier sales score highest |
 | `sales_last_7d` | Sales added in the last 7 days |
 | `active_listings` | Active listings (blank if unknown) |
 | `reviews` | Review count |
