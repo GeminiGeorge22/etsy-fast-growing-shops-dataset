@@ -1,8 +1,25 @@
-# Etsy Fast-Growing Shops: 50-Shop Sample
+# Etsy Fast-Growing Shops: 50-Shop Sample (Dec 17, 2026 snapshot)
 
 By **Etsy Pulse** (Publicrecords Data). Not affiliated with Etsy, Inc.
 
-This is a free 50-shop sample of the **Etsy Pulse fast-growing Etsy shops snapshot**: real shops whose sales grew, measured from our own daily reads of public Etsy shop sales counts (live sales data).
+This is a free 50-shop sample of the **Etsy Pulse fast-growing Etsy shops snapshot**: real shops whose sales grew, measured from our own daily reads of public Etsy shop sales counts. It is a snapshot, not a live feed.
+
+## 10 rows from the free sample
+
+The first 10 shops of the free 50-shop sample, sorted by sales added in the last 28 days (Dec 17, 2026 snapshot). The full sample is in [`sample_50_fast_growing_etsy_shops.csv`](sample_50_fast_growing_etsy_shops.csv), and you can browse the top 100 in the [interactive explorer](https://geminigeorge22.github.io/etsy-fast-growing-shops-dataset/).
+
+| # | Shop | Headline | Sales added (28 days) | Sales added (7 days) | 28-day growth | Lifetime sales | Country |
+|---|---|---|---|---|---|---|---|
+| 1 | [SilverRainSilver](https://www.etsy.com/shop/SilverRainSilver) | Eclectic Sterling Silver Jewellery | 59,310 | 13,313 | 2.7% | 2,277,874 | United Kingdom |
+| 2 | [PaperSceneCo](https://www.etsy.com/shop/PaperSceneCo) | ✨ Welcome to Paper Scene, home of quality personalised | 52,891 | 15,963 | 13.0% | 458,605 | United Kingdom |
+| 3 | [CaitlynMinimalist](https://www.etsy.com/shop/CaitlynMinimalist) | Custom Jewelry & More, Crafted with Love ♡ | 44,421 | 9,723 | 1.1% | 3,923,282 | United States |
+| 4 | [Lamoriea](https://www.etsy.com/shop/Lamoriea) | Bridesmaid Gifts, Wedding Favors & Decorations,Tumblers | 39,074 | 4,387 | 6.8% | 611,401 | United Kingdom |
+| 5 | [WarungBeads](https://www.etsy.com/shop/WarungBeads) | We do Beads and more, we back up our products! | 35,394 | 6,998 | 2.1% | 1,752,204 | United States |
+| 6 | [WisconsinKrafts](https://www.etsy.com/shop/WisconsinKrafts) | Turning Your Memories into Meaningful Gifts! | 33,061 | 1,842 | 112.0% | 62,574 | United States |
+| 7 | [OuferJewelry](https://www.etsy.com/shop/OuferJewelry) | Your Stop Shop for all Your Piercing Jewelry Needs | 28,772 | 5,640 | 3.8% | 794,557 | United States |
+| 8 | [AmyEngravedGifts](https://www.etsy.com/shop/AmyEngravedGifts) | Luxury Velvet Personalise Pet Collars,Free Shipping | 26,841 | 4,467 | 5.4% | 526,891 | United Kingdom |
+| 9 | [ModPawsUS](https://www.etsy.com/shop/ModPawsUS) | Modern Custom Pet Products - Transform Your Pet! | 26,149 | 4,640 | 6.6% | 422,120 | United States |
+| 10 | [MiraGiftsWorld](https://www.etsy.com/shop/MiraGiftsWorld) | Personalized Gifts for Any Occasion \| Shipped Next Day | 24,698 | 8,881 | 7.8% | 342,416 | United States |
 
 ## Get the full list
 
@@ -11,7 +28,7 @@ This is a free 50-shop sample of the **Etsy Pulse fast-growing Etsy shops snapsh
 - **Live Etsy data on Apify:** [Etsy Search Scraper](https://apify.com/publicrecords/etsy-search-scraper) and [Etsy Trending Shops Finder](https://apify.com/publicrecords/etsy-trending-shops-finder)
 - **Questions:** etsypulse@agentmail.to
 
-## What's in the full snapshot (Dec 18, 2026 run)
+## What's in the full snapshot (Dec 17, 2026 snapshot)
 
 - **58,208 Etsy shops**, each with at least 100 sales added in the last 28 days and read within the last 7 days.
 - Together these shops added **31.5 million+ sales in the last 28 days**.
@@ -39,7 +56,7 @@ The 50 shops that added the most sales in the last 28 days. Together they added 
 | `location` | Shop location as shown on Etsy (blank if unknown) |
 | `country` | Country parsed from the location (blank if unknown) |
 
-Unknown values are left blank, never filled with 0.
+Unknown values are shown as N/A in the sample file, never filled with 0.
 
 ## What this data cannot show
 
