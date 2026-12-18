@@ -24,6 +24,8 @@ The first 10 shops of the free 50-shop sample, sorted by sales added in the last
 ## Get the full list
 
 - **Full snapshot, all 58,208 shops, one-time CSV for $19:** [Buy on Stripe](https://buy.stripe.com/cNi4gz3lacSIblhcR1bsc01?client_reference_id=gh)
+- **Get the file, Etsy Pulse Weekly, $29/mo:** a fresh dated CSV of the full snapshot every Monday, plus all 50 niche CSVs. Cancel anytime via the [Stripe Customer Portal](https://billing.stripe.com/p/login/fZu9AT4pe7yogFB18jbsc00). No account or login needed. [Subscribe on Stripe](https://buy.stripe.com/00wcN5aNC8Cs1KH8ALbsc02?client_reference_id=gh)
+- **Use it in your AI:** [Etsy Sales Tracker on Apify](https://apify.com/publicrecords/etsy-shop-velocity)
 - **Etsy Pulse:** [https://www.etsypulse.ca](https://www.etsypulse.ca)
 - **Live Etsy data on Apify:** [Etsy Search Scraper](https://apify.com/publicrecords/etsy-search-scraper) and [Etsy Trending Shops Finder](https://apify.com/publicrecords/etsy-trending-shops-finder)
 - **Questions:** etsypulse@agentmail.to
