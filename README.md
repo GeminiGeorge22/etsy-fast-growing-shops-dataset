@@ -6,7 +6,7 @@ This is a free 50-shop sample of the **Etsy Pulse fast-growing Etsy shops snapsh
 
 ## 10 rows from the free sample
 
-The first 10 shops of the free 50-shop sample, sorted by sales added in the last 28 days (Dec 17, 2026 snapshot). The full sample is in [`sample_50_fast_growing_etsy_shops.csv`](sample_50_fast_growing_etsy_shops.csv), and you can browse the top 100 in the [interactive explorer](https://geminigeorge22.github.io/etsy-fast-growing-shops-dataset/).
+The first 10 shops of the free 50-shop sample, sorted by sales added in the last 28 days (Dec 17, 2026 snapshot). The full sample is in [`sample_50_fast_growing_etsy_shops.csv`](sample_50_fast_growing_etsy_shops.csv), and you can browse 50 niche pages in the [niche explorer](https://geminigeorge22.github.io/etsy-fast-growing-shops-dataset/).
 
 | # | Shop | Headline | Sales added (28 days) | Sales added (7 days) | 28-day growth | Lifetime sales | Country |
 |---|---|---|---|---|---|---|---|
@@ -74,3 +74,4 @@ Unknown values are shown as "Unknown" in the sample file, never filled with 0.
 ```bash
 python3 load_sample.py
 ```
+- `niches/`: 50 static niche pages (top 10 shops each) from the Dec 17, 2026 snapshot
