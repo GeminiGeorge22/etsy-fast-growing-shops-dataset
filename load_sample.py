@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Load the Etsy Pulse 50-shop sample and print the top shops by sales added in the last 28 days.
 
-Full snapshot (58,208 shops, $19 one-time CSV): https://buy.stripe.com/cNi4gz3lacSIblhcR1bsc01?client_reference_id=gh
+Full snapshot (30,346 shops, $19 one-time CSV): https://buy.stripe.com/cNi4gz3lacSIblhcR1bsc01?client_reference_id=gh
 More: https://www.etsypulse.ca
 """
 import csv
